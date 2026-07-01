@@ -39,7 +39,6 @@ export const Footer: React.FC = () => {
                 { label: '关于我们', path: '/about' },
                 { label: '种植基地', path: '/bases' },
                 { label: '产品中心', path: '/products' },
-                { label: '资讯中心', path: '/news' },
                 { label: '联系我们', path: '/contact' },
               ].map((item) => (
                 <li key={item.path}>

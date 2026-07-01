@@ -10,7 +10,6 @@ const navItems = [
   { label: '产品中心', path: '/products' },
   { label: '种植技术', path: '/technology' },
   { label: '合作洽谈', path: '/cooperation' },
-  { label: '资讯中心', path: '/news' },
   { label: '联系我们', path: '/contact' },
 ];
 

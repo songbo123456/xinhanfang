@@ -25,9 +25,9 @@ export const mockBases: Base[] = [
     id: '2',
     name: '樟树市刘公庙镇种植基地',
     location: '江西省樟树市刘公庙镇',
-    description: '位于樟树市刘公庙镇，自然环境优越，主要种植枳壳、吴茱萸、车前子等江西道地药材。基地总面积3000余亩，采用绿色生态种植模式。',
+    description: '位于樟树市刘公庙镇，自然环境优越，主要种植蔓荆子、枳壳、吴茱萸、车前子等江西道地药材。基地总面积3000余亩，采用绿色生态种植模式。',
     images: [
-      'https://images.unsplash.com/photo-1594381898411-846e7d193883?w=800&h=600&fit=crop',
+      '/images/webwxgetmsgimg.jpg',
     ],
     area: 3000,
     createdAt: new Date('2024-03-15'),
@@ -42,7 +42,7 @@ export const mockProducts: Product[] = [
     categoryId: '1',
     baseId: '1',
     images: [
-      'https://images.unsplash.com/photo-1559827291-72ee739d0d9a?w=600&h=400&fit=crop',
+      '/images/zhiqiao.jpg',
     ],
     specifications: {
       '规格': '统货',
@@ -61,7 +61,7 @@ export const mockProducts: Product[] = [
     categoryId: '1',
     baseId: '2',
     images: [
-      'https://images.unsplash.com/photo-1594381898411-846e7d193883?w=600&h=400&fit=crop',
+      '/images/去除图片LOGO (2).png',
     ],
     specifications: {
       '规格': '一级',
@@ -77,7 +77,7 @@ export const mockProducts: Product[] = [
     categoryId: '1',
     baseId: '2',
     images: [
-      'https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=600&h=400&fit=crop',
+      '/images/cheqianzi.jpg',
     ],
     specifications: {
       '规格': '统货',
@@ -94,7 +94,7 @@ export const mockProducts: Product[] = [
     categoryId: '2',
     baseId: '1',
     images: [
-      'https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=600&h=400&fit=crop',
+      '/images/chenpi.jpg',
     ],
     specifications: {
       '规格': '三年陈',

@@ -706,8 +706,8 @@ const TechnologyManager: React.FC<{ onUpdate: () => void }> = ({ onUpdate }) => 
     try {
       const stored = localStorage.getItem('adminTechnology');
       const mock = [
-        { id: '1', title: '三七规范化种植技术要点', category: '品种选择', summary: '详细介绍三七的选地、整地、播种、田间管理等关键技术要点。' },
-        { id: '2', title: '天麻室内种植技术指南', category: '育苗技术', summary: '掌握天麻室内种植的温度、湿度、光照等环境控制关键技术。' },
+        { id: '1', title: '吴茱萸规范化种植技术要点', category: '品种选择', summary: '详细介绍吴茱萸的选地、整地、播种、田间管理等关键技术要点。' },
+        { id: '2', title: '蔓荆子种植技术指南', category: '育苗技术', summary: '掌握蔓荆子种植的温度、湿度、光照等环境控制关键技术。' },
       ];
       setArticles(stored ? JSON.parse(stored) : mock);
     } catch (error) {

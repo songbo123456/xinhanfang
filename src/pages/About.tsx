@@ -12,7 +12,7 @@ const About: React.FC = () => {
   const honors = [
     { icon: <Award className="w-10 h-10" />, title: 'GAP认证企业', desc: '国家中药材GAP认证' },
     { icon: <Leaf className="w-10 h-10" />, title: '绿色种植', desc: '有机农产品认证' },
-    { icon: <Target className="w-10 h-10" />, title: '龙头企业', desc: '农业产业化重点龙头企业' },
+    { icon: <Target className="w-10 h-10" />, title: '科技企业', desc: '农业产业化重点科技企业' },
     { icon: <Heart className="w-10 h-10" />, title: '诚信企业', desc: 'AAA级信用企业' },
   ];
 

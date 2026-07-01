@@ -1,12 +1,12 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, CheckCircle, Calendar, Eye } from 'lucide-react';
+import { ArrowRight, CheckCircle } from 'lucide-react';
 import { useAppStore } from '../store';
 import { Hero } from '../components/home/Hero';
 import { Button } from '../components/common/Button';
 
 const Home: React.FC = () => {
-  const { products, news, bases } = useAppStore();
+  const { products, bases } = useAppStore();
 
   return (
     <div>
@@ -147,54 +147,6 @@ const Home: React.FC = () => {
         </div>
       </section>
 
-      {/* 资讯中心 */}
-      <section className="py-20 bg-secondary">
-        <div className="max-w-7xl mx-auto px-4">
-          <div className="text-center mb-16">
-            <span className="text-primary font-semibold text-sm uppercase tracking-wider">资讯中心</span>
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mt-2">
-              行业动态 企业新闻
-            </h2>
-          </div>
-
-          <div className="grid md:grid-cols-3 gap-8">
-            {news.map((item) => (
-              <Link
-                key={item.id}
-                to={`/news/${item.id}`}
-                className="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow"
-              >
-                <div className="h-48 overflow-hidden">
-                  <img
-                    src={item.coverImage}
-                    alt={item.title}
-                    className="w-full h-full object-cover"
-                  />
-                </div>
-                <div className="p-6">
-                  <div className="flex items-center gap-4 text-sm text-gray-500 mb-3">
-                    <span className="flex items-center gap-1">
-                      <Calendar className="w-4 h-4" />
-                      {item.createdAt.toLocaleDateString('zh-CN')}
-                    </span>
-                    <span className="flex items-center gap-1">
-                      <Eye className="w-4 h-4" />
-                      {item.views}
-                    </span>
-                  </div>
-                  <h3 className="text-xl font-bold text-gray-900 mb-3 line-clamp-2">
-                    {item.title}
-                  </h3>
-                  <p className="text-gray-600 text-sm line-clamp-2">
-                    {item.content}
-                  </p>
-                </div>
-              </Link>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* CTA 区域 */}
       <section className="py-20 bg-primary">
         <div className="max-w-4xl mx-auto px-4 text-center">
@@ -206,7 +158,7 @@ const Home: React.FC = () => {
           </p>
           <div className="flex flex-wrap gap-4 justify-center">
             <Link to="/cooperation">
-              <Button size="lg" className="bg-white text-primary hover:bg-yellow-300">
+              <Button size="lg" variant="white">
                 了解合作模式
               </Button>
             </Link>
